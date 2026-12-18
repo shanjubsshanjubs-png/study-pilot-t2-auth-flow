@@ -78,7 +78,7 @@ Add your screenshots to a `screenshots/` folder (onboarding, login, register, st
 
 ## Author
 
-Add your name and college here.
+B.S.Shanju
 
 ## AI assistance
 
